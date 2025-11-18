@@ -1,0 +1,31 @@
+
+
+# 1. DEPENDENCIAS GRANDES
+/node_modules
+npm-debug.log*
+yarn-debug.log*
+
+# 2. PLATAFORMAS MÓVILES GENERADAS
+/android
+/ios
+
+# Archivos de legado de Cordova
+/plugins
+/platforms
+
+# 3. ARCHIVOS DE FIRMA Y CONFIGURACIÓN LOCAL 
+*.jks
+*.keystore
+
+# Archivos de configuración de Gradle/IDE 
+.DS_Store
+.idea
+.vscode
+*.iml
+local.properties
+.gradle
+capacitor-assets.json
+
+# 4. DIRECTORIOS DE COMPILACIÓN WEB 
+# /build 
+# /www
